@@ -1,0 +1,163 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>F1 Race Weekend</title>
+  <link rel="stylesheet" href="f1.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="brand">F1Guide</div>
+  <a href="f1.html" class="nav-link">Home</a>
+  <a href="practi.html" class="nav-link">Practice</a>
+  <a href="quali.html" class="nav-link">Quali</a>
+  <a href="race.html" class="nav-link">Race</a>
+</nav>
+
+<header class="main-header">
+  <div class="header-content">
+    <h1>F1 Race Weekend</h1>
+    <p>Explore the weekend: practice, quali, race, and track insights.</p>
+    <a href="#weekend" class="button-primary">Weekend</a>
+  </div>
+</header>
+
+<section id="weekend" class="weekend-section">
+  <h2>Weekend Overview</h2>
+  <div class="weekend-menu">
+    <a href="practi.html" class="weekend-item">Fri – Practi</a>
+    <a href="quali.html" class="weekend-item">Sat – Quali</a>
+    <a href="race.html" class="weekend-item">Sun – Race</a>
+  </div>
+</section>
+
+<section id="tracks" class="track-section dark-bg">
+  <h2>Tracks n stats</h2>
+  <div class="track-info">
+    <div class="track-card">
+      <input type="checkbox" class="track-toggle" id="track1">
+      <label for="track1"><p>ITA Monza — 5.793 km — low drag, high speed, heavy brakes</p></label>
+      <div class="track-details"><p><span class="detail-label">Lap Record:</span> 1:19.103</p><p><span class="detail-label">Overtaking:</span> High on straights</p></div>
+    </div>
+    <div class="track-card">
+      <input type="checkbox" class="track-toggle" id="track2">
+      <label for="track2"><p>GBR Silverstone — 5.891 km — fast corners, high aero load</p></label>
+      <div class="track-details"><p><span class="detail-label">Lap Record:</span> 1:27.097</p><p><span class="detail-label">Overtaking:</span> Medium, setup dependent</p></div>
+    </div>
+    <div class="track-card">
+      <input type="checkbox" class="track-toggle" id="track3">
+      <label for="track3"><p>BEL Spa — 7.004 km — long lap, mixed weather, elevation</p></label>
+      <div class="track-details"><p><span class="detail-label">Lap Record:</span> 1:46.286</p><p><span class="detail-label">Overtaking:</span> High on straights, weather impacts</p></div>
+    </div>
+    <div class="track-card">
+      <input type="checkbox" class="track-toggle" id="track4">
+      <label for="track4"><p>MCO Monaco — 3.337 km — tight, low-speed, requires precision</p></label>
+      <div class="track-details"><p><span class="detail-label">Lap Record:</span> 1:12.909</p><p><span class="detail-label">Overtaking:</span> Very low, pole crucial</p></div>
+    </div>
+    <div class="track-card">
+      <input type="checkbox" class="track-toggle" id="track5">
+      <label for="track5"><p>JPN Suzuka — 5.807 km — high commitment, requires drag, braking</p></label>
+      <div class="track-details"><p><span class="detail-label">Lap Record:</span> 1:30.983</p><p><span class="detail-label">Overtaking:</span> Medium, precision racing</p></div>
+    </div>
+    <div class="track-card">
+      <input type="checkbox" class="track-toggle" id="track6">
+      <label for="track6"><p>BHR Bahrain — 5.412 km — traction heavy, several braking zones</p></label>
+      <div class="track-details"><p><span class="detail-label">Lap Record:</span> 1:31.447</p><p><span class="detail-label">Overtaking:</span> High, multiple opportunities</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="calendar" class="calendar-section">
+  <h2>2026 Race Calendar</h2>
+  <div class="calendar-grid">
+    <div class="race-item"><span class="race-num">1</span> BHR Bahrain — Mar 15</div>
+    <div class="race-item"><span class="race-num">2</span> SAU Saudi Arabia — Mar 22</div>
+    <div class="race-item"><span class="race-num">3</span> AUS Australia — Apr 5</div>
+    <div class="race-item"><span class="race-num">4</span> JPN Japan — Apr 19</div>
+    <div class="race-item"><span class="race-num">5</span> CHN China — May 3</div>
+    <div class="race-item"><span class="race-num">6</span> MIA Miami — May 10</div>
+    <div class="race-item"><span class="race-num">7</span> ESP Spain — May 24</div>
+    <div class="race-item"><span class="race-num">8</span> MON Monaco — May 31</div>
+    <div class="race-item"><span class="race-num">9</span> CAN Canada — Jun 14</div>
+    <div class="race-item"><span class="race-num">10</span> AUT Austria — Jun 28</div>
+    <div class="race-item"><span class="race-num">11</span> GBR Silverstone — Jul 5</div>
+    <div class="race-item"><span class="race-num">12</span> HUN Hungary — Jul 19</div>
+    <div class="race-item"><span class="race-num">13</span> BEL Spa — Aug 2</div>
+    <div class="race-item"><span class="race-num">14</span> NED Netherlands — Aug 30</div>
+    <div class="race-item"><span class="race-num">15</span> ITA Monza — Sep 6</div>
+    <div class="race-item"><span class="race-num">16</span> AZE Baku — Sep 20</div>
+    <div class="race-item"><span class="race-num">17</span> SIN Singapore — Oct 4</div>
+    <div class="race-item"><span class="race-num">18</span> USA Austin — Oct 18</div>
+    <div class="race-item"><span class="race-num">19</span> MEX Mexico City — Oct 25</div>
+    <div class="race-item"><span class="race-num">20</span> BRA São Paulo — Nov 8</div>
+    <div class="race-item"><span class="race-num">21</span>SAU Abu Dhabi — Dec 6 </div>
+  </div>
+</section>
+
+<section id="teams" class="teams-section">
+  <h2>Top Teams</h2>
+  <div class="teams-grid">
+    <div class="team-card"><p>Red Bull Racing</p></div>
+    <div class="team-card"><p>Ferrari</p></div>
+    <div class="team-card"><p>McLaren</p></div>
+    <div class="team-card"><p>Mercedes</p></div>
+    <div class="team-card"><p>Aston Martin</p></div>
+    <div class="team-card"><p>Alpine</p></div>
+  </div>
+</section>
+
+<section id="rules" class="rules-section dark-bg">
+  <h2>Rules & Strategy</h2>
+  <div class="rules-grid">
+    <div class="rule-item"><span class="rule-label">DRS</span> function: Opens the rear wing flap in designated zones to reduce drag and increase top speed.
+Button: Typically a dedicated button (often on the left side of the wheel)</div>
+    <div class="rule-item"><span class="rule-label">Pit Stops</span> Avg 2-3 sec, tyres & fuel  and damage repair, to maintain competitive pace</div>
+    <div class="rule-item"><span class="rule-label">Safety Car</span>The Safety Car in Formula 1 plays a critical role in maintaining safety during dangerous track conditions or incidents.  When deployed, it leads the field at a controlled, reduced speed—typically around 80–100 km/h—to allow marshals and recovery crews to safely clear debris, retrieve damaged cars, or attend to accidents without risking further incidents</div>
+    <div class="rule-item"><span class="rule-label">Tyre Strategy</span> Soft, medium, hard, inters,wets compounds</div>
+    <div class="rule-item"><span class="rule-label">Points</span> the top 10 drivers earn the following points:25-18-15-12-10-8-6-4-2-1</div>
+    <div class="rule-item"><span class="rule-label">Weather</span>hanges everything, rain, dry weather,etc.</div>
+    <div class="rule-item"><span class="rule-label">New Regulations</span>new regulations change the tides, for example a losing team might get an oppurtinity to evolve into a midfield team or a podium earning team</div>
+    <div class="rule-item"><span class="rule-label">ERS</span>(Energy Recovery System):
+Function: Manages the hybrid system that captures energy under braking (MGU-K) and uses it for power boosts.</div>
+<div class="rule-item"><span class="rule-label">Controls</span>K1 & K2 Buttons: Quick-access presets for ERS deployment.
+K1: Often used for overtaking mode (full ERS boost). 
+K2: Typically for maximum energy recovery or a different strategy mode. 
+HPP (High Powertrain) Rotary Dial: Adjusts engine settings like air-fuel mix, ignition timing, and power unit modes.
+STRAT (Strategy) Rotary Dial: Balances energy recovery vs. boost usage (e.g., early race: more boost; late race: more recovery)</div>
+<div class="rule-item"><span class="rule-label">gear shifts</span>Paddles: Two paddles behind the wheel—left for downshifts, right for upshifts. 
+Clutch Paddle: A third paddle to engage the clutch (used during starts and slow-speed maneuvers).</div>
+<div class="rule-item"><span class="rule-label">brake balance</span>Brake Balance:
+Rotary Dial (BB+ / BB-): Adjusts the front-to-rear brake bias.
+Brake-by-Wire: Modern F1 uses electronic brake systems, where the computer manages brake force distribution based on ERS and cornering dynamics. </div>
+<div class="rule-item"><span class="rule-label">differential settings</span>Entry & Exit Rotary Dials: Adjust how torque is distributed between rear wheels during corner entry and exit for optimal grip and handling.</div>
+<div class="rule-item"><span class="rule-label">Pit Lane & Race Controls</span>Pit-Lane Speed Limiter (PL): Caps speed to the legal limit (usually 100 km/h) when entering the pit lane.
+Pit Confirm (PC): Signals the team the driver is about to enter the pits.
+Race Start (RS): Activates a pre-set launch control mode for optimal acceleration from the grid.</div>
+<div class="rule-item"><span class="rule-label">Radio & Communication</span>Talk Button: Enables driver-to-pit communication.
+Acknowledge (ACK): Confirms receipt of a message. 
+</div>
+<div class="rule-item"><span class="rule-label">Data & Display</span>OLED Screen: Displays up to 100 pages of real-time data (speed, lap time, fuel, tire pressure, DRS status, etc.).
+LEDs: Indicate gear shifts (shift lights), and show marshals’ flag colors (e.g., yellow, blue, green).</div>
+<div class="rule-item"><span class="rule-label">Other Features</span>Mark Button: Flags a point of interest in telemetry data for later review.
+Skip 1/10 Preset: Used to quickly cycle through pre-set configurations.
+Menu Rotary: Navigates through settings (radio, screen brightness, etc.). </div>
+
+</section>
+
+<section id="drivers" class="drivers-section">
+  <h2>Championship Leaders</h2>
+  <div class="drivers-grid">
+    <div class="driver-card"><p>Max Verstappen</p><div class="driver-stats"><span>Red Bull</span> • <span>245 pts</span> • <span>5 wins</span></div></div>
+    <div class="driver-card"><p>Lando Norris</p><div class="driver-stats"><span>McLaren</span> • <span>192 pts</span> • <span>2 wins</span></div></div>
+    <div class="driver-card"><p>Oscar Piastri</p><div class="driver-stats"><span>McLaren</span> • <span>168 pts</span> • <span>1 win</span></div></div>
+  </div>
+</section>
+
+<footer class="footersorttathing">
+  <p>i like f1 a lot</p>
+</footer>
+</body>
+</html>
